@@ -1,11 +1,234 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Abdouroihamane Said Ali | Portfolio & CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <div class="theme-toggle" id="themeToggle" title="Changer de mode">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">ASA<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about" class="active">À propos</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#experience">Expérience</a></li>
+                <li><a href="#education">Formations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger" id="burgerMenu">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section" id="about">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Développeur Full-Stack & UI Designer</span>
+                <h1 class="hero-title">Abdouroihamane<br><span>Said Ali</span></h1>
+                <p class="hero-description">
+                    Passionné par le développement web et le design graphique. J'allie rigueur technique et sens de l'esthétique pour concevoir des applications web performantes, ergonomiques et méthodiquement structurées.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Me contacter</a>
+                    <a href="#experience" class="btn btn-secondary">Voir mon parcours</a>
+                </div>
+            </div>
+            <div class="hero-profile">
+                <div class="profile-card">
+                    <div class="profile-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Méthodique & Créatif</h3>
+                    <p>Progression par étapes et souci constant du détail.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="skills-section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2>Mes Compétences</h2>
+                <div class="bar"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skills-card">
+                    <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Techniques</h3>
+                    <ul class="skills-list">
+                        <li><span class="skill-name">HTML5 / CSS3</span> <span class="skill-level">Avancé</span></li>
+                        <li><span class="skill-name">JavaScript</span> <span class="skill-level">Intermédiaire</span></li>
+                        <li><span class="skill-name">PHP / MySQL</span> <span class="skill-level">Avancé</span></li>
+                        <li><span class="skill-name">Bootstrap</span> <span class="skill-level">Avancé</span></li>
+                        <li><span class="skill-name">Photoshop & Typographie</span> <span class="skill-level">Bases</span></li>
+                    </ul>
+                </div>
+                <div class="skills-card">
+                    <div class="card-icon"><i class="fas fa-sitemap"></i></div>
+                    <h3>Organisationnelles</h3>
+                    <ul class="skills-list">
+                        <li><span class="skill-name">Rigueur & Précision</span></li>
+                        <li><span class="skill-name">Sens de l'esthétique</span></li>
+                        <li><span class="skill-name">Gestion de projet par étapes</span></li>
+                        <li><span class="skill-name">Optimisation de structures</span></li>
+                    </ul>
+                </div>
+                <div class="skills-card">
+                    <div class="card-icon"><i class="fas fa-user-astronaut"></i></div>
+                    <h3>Profil & Langues</h3>
+                    <div class="sub-block">
+                        <h4>Qualités</h4>
+                        <p>Curiosité technique, grande autonomie et créativité continue.</p>
+                    </div>
+                    <div class="sub-block" style="margin-top: 1.5rem;">
+                        <h4>Langues</h4>
+                        <ul class="skills-list">
+                            <li><span class="skill-name">Français</span> <span class="skill-level">Courant</span></li>
+                            <li><span class="skill-name">Anglais</span> <span class="skill-level">Technique</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="experience-section light-bg" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2>Expérience Professionnelle</h2>
+                <div class="bar"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Développement Web</h3>
+                        <span class="timeline-tag">Front-end & Back-end</span>
+                        <p>Conception d'interfaces web modernes et intégration de logiques applicatives. Développement de projets robustes et dynamiques structurés de manière épurée.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Gestion de Bases de Données</h3>
+                        <span class="timeline-tag">MySQL</span>
+                        <p>Modélisation de données, écriture et optimisation de requêtes SQL complexes pour garantir l'intégrité et la rapidité d'accès aux informations du système.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Supports Visuels & Design</h3>
+                        <span class="timeline-tag">Graphisme</span>
+                        <p>Création d'affiches publicitaires, travail sur la typographie et retouche graphique pour harmoniser l'identité visuelle des livrables digitaux et imprimés.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="education-section" id="education">
+        <div class="container">
+            <div class="section-header">
+                <h2>Formations</h2>
+                <div class="bar"></div>
+            </div>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="edu-icon"><i class="fab fa-html5"></i></div>
+                    <h3>Développement Web</h3>
+                    <p>Maîtrise complète de l'architecture des applications web modernes : HTML, CSS, JavaScript pour le dynamisme client, combiné à PHP et MySQL pour la robustesse serveur.</p>
+                </div>
+                <div class="education-card">
+                    <div class="edu-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Design Graphique</h3>
+                    <p>Apprentissage et intégration des bases fondamentales sur Photoshop, création réfléchie d'affiches publicitaires et maîtrise de la typographie pour les interfaces utilisateur.</p>
+                </div>
+                <div class="education-card">
+                    <div class="edu-icon"><i class="fas fa-cubes"></i></div>
+                    <h3>Outils Numériques</h3>
+                    <p>Utilisation avancée du framework Bootstrap pour créer des interfaces responsive de manière efficace, et administration rigoureuse des bases de données relationnelles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section light-bg" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Me Contacter</h2>
+                <div class="bar"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Restons en contact</h3>
+                    <p>N'hésitez pas à me joindre pour toute proposition de projet, collaboration ou échange technique.</p>
+                    <div class="info-links">
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <p><a href="mailto:votre.email@exemple.com">abdouroihamane7@icloud.com</a></p> </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <span>Téléphone</span>
+                                <p><a href="tel:+2690000000">+221 77 778 74 04</a></p> </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span>Adresse</span>
+                                <p>Medina, Dakar</p> </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message envoyé avec succès !');">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" required placeholder="Ex: Jean Dupont">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresse email</label>
+                            <input type="email" id="email" required placeholder="Ex: jean.dupont@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Votre message</label>
+                            <textarea id="message" rows="5" required placeholder="Votre message ici..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Abdouroihamane Said Ali. Tous droits réservés.</p>
+            <div class="footer-socials">
+                <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
